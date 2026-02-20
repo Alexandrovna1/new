@@ -1,0 +1,82 @@
+html, body, .wrapper {
+    height: 100%;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+
+    color: #2D2D2D;
+    font-family: "Epilogue", sans-serif;
+}
+
+.container {
+    width: 100%;
+    max-width: 1180px;
+}
+
+/* шапка */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+.nav {
+}
+
+.links {
+  display: flex;
+  gap: 50px;
+  list-style-type: none;
+}
+
+.link a {
+    color: inherit;
+    font-size: 17px;
+    text-decoration: none;
+
+    transition: 300ms;
+}
+
+.link:hover a {
+    color: tomato;
+}
+
+/* домашняя */
+.home {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    min-height: 75vh;
+}
+
+.home .content {
+}
+
+.home .caption {
+    font-size: 20px;
+}
+
+.home .title {
+    font-size: 80px;
+}
+
+.home .description {
+    font-size: 17px;
+}
+
+.home .cover {
+
+}
+
+footer {
+    margin-top: auto;
+}
